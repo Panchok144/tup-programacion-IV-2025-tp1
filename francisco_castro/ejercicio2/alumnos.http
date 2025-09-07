@@ -1,0 +1,34 @@
+@url = http://localhost:3002
+
+###
+POST {{url}}/alumnos
+Content-Type: application/json
+
+
+{   
+  
+   "alumno":"bichi",
+   "notas":[4,8,6],
+
+    "alumno":"pepe",
+   "notas":[4,8,6]
+}
+
+###
+PUT {{url}}/alumnos/0
+Content-Type: application/json
+
+
+{
+    "nuevoNombre": "hola"
+}
+
+### 
+GET {{url}}/alumnos
+
+
+###
+GET {{url}}/alumnos/pepe
+
+###
+DELETE {{url}}/alumnos/0
